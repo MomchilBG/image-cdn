@@ -1,10 +1,50 @@
 [
-  { "file": "Christmas_Kep.png", "alt": "Christmas_Kep.png" },
-  { "file": "Cute_Kep.jpg", "alt": "Cute_Kep.jpg" },
-  { "file": "Kepler_Happy.jpg", "alt": "Kepler_Happy.jpg" },
-  { "file": "KepNDrac.jpg", "alt": "KepNDrac.jpg" },
-  { "file": "Im_Alright_Kep.jpg", "alt": "Im_Alright_Kep.jpg" },
-  { "file": "Kep_Blep.png", "alt": "Kep_Blep.png" },
-  { "file": "Kepler_Bourne.png", "alt": "Kepler_Bourne.png" },
-  { "file": "Kepler_Refsheet_Old.png", "alt": "Kepler_Refsheet_Old.png" }
+  {
+    "file": "Christmas_Kep.png",
+    "alt": "Christmas_Kep.png",
+    "main_info": "Christmas Kep",
+    "additional_info": "Skunkify (SnarlingCanine) https://snarlingcanine.carrd.co/"
+  },
+  {
+    "file": "Cute_Kep.jpg",
+    "alt": "Cute_Kep.jpg",
+    "main_info": "Cute Keppy",
+    "additional_info": "HIVE https://www.furaffinity.net/user/hive43"
+  },
+  {
+    "file": "Kepler_Happy.jpg",
+    "alt": "Kepler_Happy.jpg",
+    "main_info": "Happy Kep",
+    "additional_info": "fadzai https://www.furaffinity.net/user/fadzai"
+  },
+  {
+    "file": "KepNDrac.jpg",
+    "alt": "KepNDrac.jpg",
+    "main_info": "Kep n Drac",
+    "additional_info": "Foy https://linktr.ee/ItsFoy"
+  },
+  {
+    "file": "Im_Alright_Kep.jpg",
+    "alt": "Im_Alright_Kep.jpg",
+    "main_info": "Masked Emotions",
+    "additional_info": "Alex Fevralsky https://www.furaffinity.net/user/-soda-"
+  },
+  {
+    "file": "Kep_Blep.png",
+    "alt": "Kep_Blep.png",
+    "main_info": "Kep Blep",
+    "additional_info": "HIVE https://www.furaffinity.net/user/hive43"
+  },
+  {
+    "file": "Kepler_Bourne.png",
+    "alt": "Kepler_Bourne.png",
+    "main_info": "Kepler Voorhees",
+    "additional_info": "AwfulRabbit https://www.furaffinity.net/user/awfulrabbit/"
+  },
+  {
+    "file": "Kepler_Refsheet_Old.png",
+    "alt": "Kepler_Refsheet_Old.png",
+    "main_info": "Old Refsheet",
+    "additional_info": "Foy https://linktr.ee/ItsFoy"
+  }
 ]

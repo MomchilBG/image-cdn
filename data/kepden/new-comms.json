@@ -1,5 +1,20 @@
 [
-  { "file": "Autumn_Kep.png", "alt": "Autumn_Kep.png" },
-  { "file": "Kepler_Refsheet_New.png", "alt": "Kepler_Refsheet_New.png" },
-  { "file": "KeplerOutside.png", "alt": "KeplerOutside.png" }
+  {
+    "file": "Autumn_Kep.png",
+    "alt": "Autumn_Kep.png",
+    "main_info": "Autumn",
+    "additional_info": "EllipsisArt https://www.furaffinity.net/user/ellipsisart/"
+  },
+  {
+    "file": "Kepler_Refsheet_New.png",
+    "alt": "Kepler_Refsheet_New.png",
+    "main_info": "New Refsheet",
+    "additional_info": "Foy https://linktr.ee/ItsFoy"
+  },
+  {
+    "file": "KeplerOutside.png",
+    "alt": "KeplerOutside.png",
+    "main_info": "Deep in thoughts",
+    "additional_info": "Foy https://linktr.ee/ItsFoy"
+  }
 ]
